@@ -1,0 +1,47 @@
+{
+ "repo": "6000-land-use-apis-for-agents-by-agentpopulation",
+ "title": "Land use API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 6030,
+ "unique_urls": 6030,
+ "services": 1328,
+ "formats": {
+  "json": 5780,
+  "xml": 21,
+  "geojson": 229
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 3359,
+  "Government & Open Data": 1757,
+  "Hydrology & Oceans": 301,
+  "Transport & Mobility": 231,
+  "Environment": 127,
+  "Hazards": 76,
+  "Energy": 49,
+  "Maritime": 45,
+  "Weather & Climate": 38,
+  "Health": 18,
+  "Statistics & Economy": 14,
+  "Aviation": 7,
+  "Science": 6,
+  "Finance": 2
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `landuse, land_use, landcover`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Land_use_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 6030
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
